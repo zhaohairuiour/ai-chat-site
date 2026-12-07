@@ -21,16 +21,16 @@
 
   const REPO = 'zhaohairuiour/ai-chat-app';
   const BRANCH = 'main';
-  const APK_FALLBACK = `https://github.com/${REPO}/releases/download/v3.32.108/ai-chat-app-v3.32.108-full-nokeys.apk`;
-  const APK_FALLBACK_LITE = `https://github.com/${REPO}/releases/download/v3.32.108/ai-chat-app-v3.32.108-lite-nokeys.apk`;
+  const APK_FALLBACK = `https://github.com/${REPO}/releases/download/v3.32.109/ai-chat-app-v3.32.109-full-nokeys.apk`;
+  const APK_FALLBACK_LITE = `https://github.com/${REPO}/releases/download/v3.32.109/ai-chat-app-v3.32.109-lite-nokeys.apk`;
   const APK_MIRRORS = [
     { id: 'com', name: 'gh-proxy.com', prefix: 'https://gh-proxy.com/' },
     { id: 'net', name: 'ghproxy.net', prefix: 'https://ghproxy.net/' }
   ];
   let apkTarget = APK_FALLBACK;
   let apkTargetLite = APK_FALLBACK_LITE;
-  let apkSizeFull = 276371211;
-  let apkSizeLite = 4458102;
+  let apkSizeFull = 276391747;
+  let apkSizeLite = 4474542;
   let dlVariant = 'full';
   const MANIFEST_MIRRORS = [
     `https://gh-proxy.com/https://raw.githubusercontent.com/${REPO}/${BRANCH}/version.json`,
